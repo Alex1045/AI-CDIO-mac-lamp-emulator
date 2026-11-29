@@ -1,6 +1,6 @@
 # Run BitDIY with a physical Bit5 on macOS
 
-This guide starts from a fresh clone of [Lamp-Bluetooth-Emulator-Connector](https://github.com/Alex1045/Lamp-Bluetooth-Emulator-Connector). It explains how to run BitDIY inside an Android emulator and connect it to your own physical Bit5 through your Mac.
+This guide starts from a fresh clone of [AI CDIO mac lamp emulator](https://github.com/Alex1045/AI-CDIO-mac-lamp-emulator). It explains how to run BitDIY inside an Android emulator and connect it to your own physical Bit5 through your Mac.
 
 ```text
 BitDIY in Pixel_7 ↔ Virtual Bit5 ↔ Python bridge ↔ Mac Bluetooth ↔ Real Bit5
@@ -32,8 +32,8 @@ If `python3` is older than 3.11, install a supported Python version before conti
 ## 2. Clone the repository and install Python dependencies
 
 ```sh
-git clone https://github.com/Alex1045/Lamp-Bluetooth-Emulator-Connector.git
-cd Lamp-Bluetooth-Emulator-Connector
+git clone https://github.com/Alex1045/AI-CDIO-mac-lamp-emulator.git
+cd AI-CDIO-mac-lamp-emulator
 python3 -m venv .venv
 .venv/bin/python -m pip install --upgrade pip
 .venv/bin/python -m pip install -e .

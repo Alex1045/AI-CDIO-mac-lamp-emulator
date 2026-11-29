@@ -1,4 +1,4 @@
-# Lamp Bluetooth Emulator Connector
+# AI CDIO mac lamp emulator
 
 **macOS-only Python BLE bridge for connecting BitDIY in an Android emulator to real Bit5 hardware.**
 
@@ -39,7 +39,7 @@ every 15 seconds. These recovery measures do not guarantee BitDIY compatibility.
 Use the existing Python 3.13 installation or another Python 3.11+ environment. The Android optional dependencies for Bumble include gRPC/protobuf; they are required for Netsim transport.
 
 ```sh
-cd Lamp-Bluetooth-Emulator-Connector
+cd AI-CDIO-mac-lamp-emulator
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
